@@ -1,0 +1,151 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 25px;
+    border-bottom: 2px solid #dddddd;
+}
+
+header h1 {
+    margin-bottom: 0;
+}
+
+nav a {
+    color: #174ea6;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+article {
+    flex: 3;
+    min-width: 0;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+section img {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.subscribe {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #111111;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.subscribe:hover {
+    background-color: #cc0000;
+}
+
+video,
+iframe {
+    width: 80%;
+    max-width: 100%;
+    border: none;
+    background-color: #eeeeee;
+}
+
+audio {
+    max-width: 100%;
+}
+
+aside {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 250px;
+}
+
+aside h2 {
+    font-size: 20px;
+}
+
+.video-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.video-list li {
+    margin-bottom: 15px;
+}
+
+.video-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #222222;
+}
+
+.video-list img {
+    width: 120px;
+    border-radius: 6px;
+}
+
+.video-list span {
+    font-size: 14px;
+}
+
+.video-list a:hover {
+    color: #174ea6;
+    background-color: #f0f0f0;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+
+    article,
+    aside {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    video,
+    iframe {
+        width: 100%;
+    }
+
+    video,
+    .youtube {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
