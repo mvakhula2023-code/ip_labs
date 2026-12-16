@@ -1,0 +1,160 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222222;
+    margin: 0;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 1px solid #cccccc;
+}
+
+header h1 {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: #174ea6;
+    margin: 0 12px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #222222;
+    margin-bottom: 15px;
+}
+
+fieldset {
+    padding: 20px;
+    border: 1px solid #aaaaaa;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+label {
+    line-height: 1.8;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 250px;
+    max-width: 90%;
+}
+
+input[type="number"] {
+    width: 80px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+select[multiple] {
+    width: 220px;
+}
+
+input[type="range"] {
+    vertical-align: middle;
+}
+
+textarea {
+    width: 95%;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+input[type="file"] {
+    max-width: 100%;
+}
+
+input[type="color"] {
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    background-color: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #125184;
+}
+
+#result {
+    color: green;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    background-color: #222222;
+    color: white;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    fieldset {
+        padding: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
