@@ -1,0 +1,1 @@
+Додайте шість JPG-фотографій: tokyo.jpg, rome.jpg, paris.jpg, tokyo2.jpg, rome2.jpg, paris2.jpg. Зазначте авторів і ліцензії у підписах за потреби.
