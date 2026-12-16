@@ -1,0 +1,204 @@
+
+/* Загальні властивості */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+    font-family: "Roboto Condensed", Arial, sans-serif;
+    font-size: 16px;
+
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* Навігаційне меню */
+
+.navigation {
+    padding: 15px 30px;
+    background-color: #eeeeee;
+}
+
+.navigation a {
+    margin-right: 20px;
+    color: #252775;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
+/* Основний блок четвертого варіанта */
+
+header#events_container {
+    display: block;
+
+    width: 100%;
+    margin: 0;
+    padding: 30px 0;
+
+    background-color: #252775;
+
+    font-family: "Roboto Condensed", Arial, sans-serif;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+/* Контейнер */
+
+#events_container .container {
+    max-width: 1170px;
+
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Заголовок */
+
+.events-title {
+    margin: 0 0 25px 0;
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.events-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.events-title a:hover {
+    text-decoration: underline;
+}
+
+/* Список подій */
+
+.events-list {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* Окрема картка події */
+
+.event {
+    margin: 0;
+    padding: 0;
+
+    background-color: #ffffff;
+
+    border: 1px solid #dddddd;
+
+    overflow: hidden;
+}
+
+/* Посилання картки */
+
+.event a {
+    display: block;
+
+    height: 100%;
+
+    color: #333333;
+    text-decoration: none;
+}
+
+/* Зображення */
+
+.event img {
+    display: block;
+
+    width: 100%;
+    height: 130px;
+
+    object-fit: cover;
+}
+
+/* Дата події */
+
+.event-date {
+    margin: 0;
+    padding: 8px 12px 0;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    color: #555555;
+}
+
+/* Назва події */
+
+.event-title {
+    margin: 0;
+    padding: 8px 12px 15px;
+
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+
+    color: #252775;
+}
+
+/* Псевдокласи */
+
+.event a:hover .event-title {
+    text-decoration: underline;
+}
+
+.event:hover {
+    background-color: #f5f5f5;
+}
+
+/* Нижня частина сторінки */
+
+footer {
+    margin: 0;
+    padding: 20px;
+
+    background-color: #eeeeee;
+
+    color: #333333;
+    text-align: center;
+    font-size: 16px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Адаптація для планшетів */
+
+@media (max-width: 900px) {
+
+    .events-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 600px) {
+
+    .events-list {
+        grid-template-columns: 1fr;
+    }
+
+    .events-title {
+        font-size: 22px;
+    }
+
+    .event img {
+        height: 180px;
+    }
+
+}
