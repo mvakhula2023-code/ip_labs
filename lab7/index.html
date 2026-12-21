@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab7 — Події та новини університету</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navigation" aria-label="Навігація">
+        <div class="container nav-inner">
+            <a href="../index.html">Головна — список робіт</a>
+            <a href="#events_container">Події</a>
+            <a href="#news">Новини</a>
+        </div>
+    </nav>
+
+    <!-- Варіант 1. Flexbox -->
+    <header id="events_container">
+        <div class="container">
+            <div class="section-heading">
+                <h1>Незабаром у Львівській політехніці</h1>
+                <a href="https://lpnu.ua/">Сайт університету →</a>
+            </div>
+            <div class="events-list">
+                <article class="event">
+                    <time datetime="2026-12-22">22 грудня 2026</time>
+                    <h2>День дипломатичної служби України</h2>
+                </article>
+                <article class="event">
+                    <time datetime="2026-12-22">22 грудня 2026</time>
+                    <h2>Засідання Вченої ради університету</h2>
+                </article>
+                <article class="event">
+                    <time datetime="2027-01-20">20–22 січня 2027</time>
+                    <h2>Математика та сучасні засоби доступності</h2>
+                </article>
+                <article class="event">
+                    <time datetime="2027-01-25">25–31 січня 2027</time>
+                    <h2>Global Game Jam 2027</h2>
+                </article>
+            </div>
+        </div>
+    </header>
+
+    <!-- Grid Layout -->
+    <main>
+        <div class="main-container container">
+            <section id="news" aria-labelledby="news-title">
+                <div class="section-heading news-heading">
+                    <h2 id="news-title">Новини університету</h2>
+                    <a href="https://lpnu.ua/">До офіційних новин →</a>
+                </div>
+                <p class="source-note">Навчальна верстка архівного зразка з методичних матеріалів.</p>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <img src="img/news-1.jpg" alt="Студентка університету">
+                        <div class="news-content">
+                            <p class="category">Освіта</p>
+                            <h3>Студентська участь у міжнародній науковій школі</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-2.jpg" alt="Афіша наукової лекції">
+                        <div class="news-content">
+                            <p class="category">Наука</p>
+                            <h3>Лекція-презентація для студентів та викладачів</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-3.jpg" alt="Учасники культурного заходу">
+                        <div class="news-content">
+                            <p class="category">Культура</p>
+                            <h3>Фотовиставка у Львівській політехніці</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-4.jpg" alt="Автомобілі з українським прапором">
+                        <div class="news-content">
+                            <p class="category">Волонтерство</p>
+                            <h3>Гуманітарна допомога та волонтерські ініціативи</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-5.jpg" alt="Транспортна розв’язка">
+                        <div class="news-content">
+                            <p class="category">Дослідження</p>
+                            <h3>Нові матеріали й технології для транспортної галузі</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-6.jpg" alt="Навчальна аудиторія з комп’ютерами">
+                        <div class="news-content">
+                            <p class="category">Освіта</p>
+                            <h3>Підготовка до студентських олімпіад</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-7.jpg" alt="Група учасників конференції">
+                        <div class="news-content">
+                            <p class="category">Конференції</p>
+                            <h3>Міжнародний науково-практичний захід для інженерів</h3>
+                        </div>
+                    </article>
+                    <article class="news-card">
+                        <img src="img/news-8.jpg" alt="Чоловік з фотоапаратом">
+                        <div class="news-content">
+                            <p class="category">Спільнота</p>
+                            <h3>Історії людей та університетської спільноти</h3>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>Лабораторна робота №7 · Flexbox, Grid, transitions, animations</p>
+            <a href="../index.html">До списку робіт</a>
+        </div>
+    </footer>
+</body>
+</html>

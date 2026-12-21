@@ -1,0 +1,458 @@
+/* Скидання стандартних стилів */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основна палітра кольорів */
+
+:root {
+    --text: #2d2d2d;
+    --hero: #f7f5fd;
+    --mint: #e5f4f2;
+    --yellow: #f7d17d;
+    --blue: #3366ff;
+    --muted: #636363;
+}
+
+/* Загальні властивості */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    color: var(--text);
+    background-color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Загальний контейнер */
+
+.container {
+    width: min(100% - 80px, 1120px);
+    margin-inline: auto;
+}
+
+/* Шапка сайту */
+
+.header {
+    background-color: #ffffff;
+}
+
+.header-inner {
+    min-height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+}
+
+/* Навігаційне меню */
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    color: var(--text);
+}
+
+/* Загальні властивості кнопок */
+
+.button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 54px;
+    min-width: 150px;
+
+    padding: 12px 26px;
+
+    font-weight: 500;
+    border-radius: 10px;
+    border: none;
+
+    text-align: center;
+    transition: filter 0.2s;
+}
+
+.button:hover {
+    filter: brightness(0.94);
+}
+
+.button:focus-visible,
+.link-button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #2d2d2d;
+    outline-offset: 4px;
+}
+
+/* Синя кнопка */
+
+.button-blue {
+    color: #ffffff;
+    background-color: var(--blue);
+}
+
+/* Жовта кнопка */
+
+.button-yellow {
+    color: var(--text);
+    background-color: var(--yellow);
+    min-width: 200px;
+}
+
+/* Секція Hero */
+
+.hero {
+    background-color: var(--hero);
+}
+
+.hero-inner {
+    min-height: 550px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding-block: 80px;
+    gap: 30px;
+}
+
+/* Основний заголовок */
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+/* Опис секції Hero */
+
+.hero p,
+.contact p {
+    max-width: 540px;
+
+    color: var(--muted);
+
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero .button {
+    margin-top: 8px;
+}
+
+/* Секція із зображенням */
+
+.media {
+    background-color: #f2faf8;
+    padding: 70px 0;
+}
+
+.hero-image {
+    margin-inline: auto;
+    width: min(100%, 765px);
+    border-radius: 12px;
+}
+
+/* Секція брендів */
+
+.brands {
+    padding: 60px 0 25px;
+}
+
+.brand-list {
+    max-width: 780px;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px 48px;
+
+    font-size: 22px;
+    font-weight: 600;
+    color: #717171;
+}
+
+/* Секція послуг */
+
+.features {
+    padding: 50px 30px 85px;
+}
+
+/* Контейнер карток */
+
+.feature-grid {
+    max-width: 720px;
+
+    margin-inline: auto;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 24px;
+}
+
+/* Окрема картка послуг */
+
+.feature {
+    flex: 1 1 calc(50% - 12px);
+
+    background-color: #f7f7f7;
+
+    padding: 30px;
+
+    min-width: 0;
+    border-radius: 8px;
+}
+
+/* Зображення картки */
+
+.feature img {
+    margin-bottom: 20px;
+}
+
+/* Заголовок картки */
+
+.feature h2 {
+    font-size: 20px;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+/* Текст картки */
+
+.feature p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* Секція відгуків */
+
+.testimonial {
+    background-color: var(--mint);
+    padding: 80px 0;
+}
+
+.quote-inner {
+    text-align: center;
+    max-width: 790px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.quotation {
+    font-size: 72px;
+    line-height: 0.85;
+    font-weight: 700;
+}
+
+blockquote {
+    font-weight: 500;
+    font-size: clamp(18px, 2vw, 23px);
+}
+
+/* Контактна секція */
+
+.contact {
+    background-color: #fcfaf5;
+    padding: 95px 0;
+}
+
+.contact-inner {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    text-align: center;
+
+    gap: 24px;
+}
+
+.contact h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+/* Нижня частина сторінки */
+
+.footer {
+    padding: 32px 0;
+}
+
+.footer-inner {
+    display: flex;
+
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 20px;
+
+    font-size: 14px;
+}
+
+.footer-inner a:hover {
+    text-decoration: underline;
+}
+
+/* Модальне вікно */
+
+dialog {
+    width: min(430px, calc(100% - 32px));
+
+    border: none;
+    border-radius: 12px;
+
+    margin: auto;
+    padding: 30px;
+}
+
+dialog::backdrop {
+    background: rgba(45, 45, 45, 0.45);
+}
+
+.dialog-content {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 16px;
+}
+
+/* Адаптація для мобільних пристроїв */
+
+@media (max-width: 700px) {
+
+    .container {
+        width: calc(100% - 40px);
+    }
+
+    .header-inner {
+        min-height: 78px;
+        gap: 12px;
+    }
+
+    .header .logo img {
+        width: 125px;
+    }
+
+    .nav {
+        gap: 12px;
+    }
+
+    .nav .button {
+        min-width: 82px;
+        min-height: 42px;
+
+        padding: 8px 12px;
+    }
+
+    .link-button,
+    .nav .button {
+        font-size: 13px;
+    }
+
+    .hero-inner {
+        min-height: 380px;
+
+        padding-block: 65px;
+        gap: 22px;
+    }
+
+    .hero p,
+    .contact p {
+        font-size: 16px;
+    }
+
+    .media {
+        padding: 36px 0;
+    }
+
+    .brands {
+        padding: 36px 0 12px;
+    }
+
+    .brand-list {
+        gap: 16px 26px;
+        font-size: 17px;
+    }
+
+    .features {
+        padding: 32px 20px 50px;
+    }
+
+    .feature {
+        flex-basis: 100%;
+        padding: 24px;
+    }
+
+    .testimonial,
+    .contact {
+        padding: 54px 0;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+/* Вимкнення анімації за налаштуваннями користувача */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .button {
+        transition: none;
+    }
+
+}
