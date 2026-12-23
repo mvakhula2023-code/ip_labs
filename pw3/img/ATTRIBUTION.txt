@@ -1,0 +1,10 @@
+china.jpg: danielbuechele, CC BY 2.0
+https://www.flickr.com/photos/danielbuechele/6061409035/
+https://creativecommons.org/licenses/by/2.0/
+
+flower.jpg: vultilion, CC BY 2.0
+https://www.flickr.com/photos/vultilion/6056698931/
+https://creativecommons.org/licenses/by/2.0/
+
+The first two photographs were distributed in the scikit-learn sample dataset.
+grace_hopper.jpg: photo of Grace Hopper distributed with Matplotlib sample data.

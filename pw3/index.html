@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Trivia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#home">Skip to main content</a>
+    <header>
+        <a class="brand" href="#home">World Trivia</a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="home">
+            <h1>Welcome to World Trivia!</h1>
+            <p>Explore fascinating facts about our world, discover new topics and test your knowledge. From culture and nature to technology, there is always something new to learn.</p>
+        </section>
+
+        <section id="trivia">
+            <h2>Trivia</h2>
+            <article class="trivia-item" id="culture">
+                <img src="img/china.jpg" alt="Traditional Chinese architecture surrounded by greenery">
+                <div>
+                    <h3>Culture and geography</h3>
+                    <p>China is home to many distinctive architectural traditions. Curved roofs and richly decorated buildings are among their recognizable features.</p>
+                </div>
+            </article>
+            <article class="trivia-item" id="nature">
+                <img src="img/flower.jpg" alt="A flowering plant in close-up">
+                <div>
+                    <h3>Nature</h3>
+                    <p>Many flowers attract insects that help transfer pollen from one flower to another. Pollination is an important part of plant reproduction.</p>
+                </div>
+            </article>
+            <article class="trivia-item" id="technology">
+                <img src="img/grace_hopper.jpg" alt="Portrait of computer scientist Grace Hopper">
+                <div>
+                    <h3>Technology</h3>
+                    <p>Grace Hopper was a pioneer of computer programming and helped advance the development of programming languages.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="category-list">
+                <li><a href="#culture">Culture &amp; Geography</a></li>
+                <li><a href="#nature">Nature</a></li>
+                <li><a href="#technology">Technology</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <div class="table-wrapper" tabindex="0" role="region" aria-label="Example scores table, horizontally scrollable">
+                <table>
+                    <caption class="sr-only">Example World Trivia leaderboard</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Anna</td><td>980</td><td>Ukraine</td><td>Nature</td><td>2026-12-20</td></tr>
+                        <tr><td>2</td><td>Daniel</td><td>940</td><td>Poland</td><td>Technology</td><td>2026-12-20</td></tr>
+                        <tr><td>3</td><td>Maria</td><td>910</td><td>Italy</td><td>Culture</td><td>2026-12-19</td></tr>
+                        <tr><td>4</td><td>Alex</td><td>870</td><td>Canada</td><td>Geography</td><td>2026-12-19</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="note">Sample leaderboard for the practical assignment.</p>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <p>Get ready for a new challenge with our Puzzle of the Day.</p>
+            <button class="subscribe-button" type="button" id="subscribe-button" aria-pressed="false">
+                Subscribe to Puzzle of the Day
+            </button>
+            <p class="note" id="subscribe-status" role="status">Demo subscription – no emails are sent.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Have a question or suggestion? Send us a message using the form below.</p>
+            <form id="contact-form">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+
+                <button type="submit">Send message</button>
+                <p id="form-status" class="note" role="status">Demo form – messages are not sent to a server.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>World Trivia &middot; Practical work №3</p>
+        <a href="../index.html" lang="uk">Повернутися до списку робіт</a>
+    </footer>
+
+    <script>
+        const subscribeButton = document.getElementById("subscribe-button");
+        const subscribeStatus = document.getElementById("subscribe-status");
+
+        subscribeButton.addEventListener("click", function () {
+            const subscribed = this.getAttribute("aria-pressed") === "true";
+            this.setAttribute("aria-pressed", String(!subscribed));
+            this.textContent = subscribed
+                ? "Subscribe to Puzzle of the Day"
+                : "Unsubscribe from Puzzle of the Day";
+            subscribeStatus.textContent = subscribed
+                ? "Demo subscription cancelled."
+                : "Demo subscription activated. No emails will be sent.";
+        });
+
+        const contactForm = document.getElementById("contact-form");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("form-status").textContent =
+                "Thank you! The form passed validation. This demo does not send messages.";
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
